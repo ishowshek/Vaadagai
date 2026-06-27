@@ -1,0 +1,340 @@
+/* ==========================================================================
+   ADVANCED ECOSYSTEM DESIGN OVERHAUL (WITH VIDEO INTERACTION BLOCKS)
+   ========================================================================== */
+
+/* Cinematic Video Hero System Container */
+.eco-hero-video-container {
+    position: relative;
+    width: 50%;
+    height: 85vh;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background-color: #050811;
+}
+
+/* Perfect cover fitting for background loops */
+.hero-video-element {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* High contrast dark scrim to secure crisp text visibility */
+.video-overlay-scrim {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, 
+                rgba(7, 10, 18, 0.85) 0%, 
+                rgba(7, 10, 18, 0.6) 50%, 
+                #070a12 100%);
+    z-index: 2;
+}
+
+/* Foreground content over template layers */
+.eco-hero-content {
+    position: relative;
+    z-index: 3;
+    text-align: center;
+    padding: 0 1.5rem;
+}
+
+.eco-hero-content h1 {
+    font-size: 3.8rem;
+    max-width: 900px;
+    margin: 1.5rem auto;
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.badge-animated {
+    animation: badgeFloat 3s ease-in-out infinite;
+    background: rgba(20, 184, 166, 0.15) !important;
+    border: 1px solid rgba(20, 184, 166, 0.4) !important;
+    color: var(--accent-primary) !important;
+}
+
+.hero-btn-row {
+    margin-top: 2.5rem;
+}
+
+.hero-btn-row .btn i {
+    margin-left: 0.5rem;
+    transition: transform var(--transition-smooth);
+}
+
+.hero-btn-row .btn:hover i {
+    transform: translateY(4px);
+}
+
+/* Section Matrix Alignment */
+.alignment-center {
+    align-items: center;
+}
+
+/* Core Split Graphic Layout with Neon Ring Borders */
+.eco-graphic-panel {
+    position: relative;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 30px 60px rgba(0,0,0,0.6);
+}
+
+.eco-panel-img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    display: block;
+    filter: brightness(0.95);
+    transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.eco-graphic-panel:hover .eco-panel-img {
+    transform: scale(1.04);
+}
+
+/* Frosted glass dynamic metric label overlay */
+.glass-stat-overlay {
+    position: absolute;
+    bottom: 2rem;
+    left: 2rem;
+    background: rgba(11, 15, 25, 0.7);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    padding: 1.25rem 2rem;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+.pulse-indicator-green {
+    width: 10px;
+    height: 10px;
+    background-color: #10b981;
+    border-radius: 50%;
+    box-shadow: 0 0 0 rgba(16, 185, 129, 0.5);
+    animation: greenRadarPulse 2s infinite;
+}
+
+.glass-stat-overlay i { font-size: 1.8rem; }
+.glass-stat-overlay h4 { color: #ffffff; font-size: 1.05rem; margin: 0; }
+.glass-stat-overlay p { color: var(--accent-primary); font-size: 0.75rem; font-weight: 700; text-transform: uppercase; margin: 2px 0 0; }
+
+/* Text Blocks Typography rows features list */
+.eco-text-block h2 { font-size: 2.6rem; margin: 1rem 0 1.5rem; }
+
+.eco-feature-row {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+    transition: transform var(--transition-smooth);
+}
+
+.eco-feature-row:hover {
+    transform: translateX(6px);
+}
+
+.eco-mini-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: var(--radius-md);
+    background-color: rgba(6, 182, 212, 0.08);
+    border: 1px solid rgba(6, 182, 212, 0.2);
+    color: var(--accent-secondary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    flex-shrink: 0;
+    transition: var(--transition-smooth);
+}
+
+.eco-feature-row:hover .eco-mini-icon {
+    background-color: var(--accent-secondary);
+    color: #000000;
+    border-color: var(--accent-secondary);
+    box-shadow: 0 0 15px rgba(6, 182, 212, 0.4);
+}
+
+.eco-feature-row h4 { font-size: 1.2rem; margin-bottom: 0.35rem; color: #ffffff; }
+.eco-feature-row p { color: var(--text-secondary); font-size: 0.95rem; }
+
+/* Connected Portal Module Cards (Matrix View) */
+.pattern-overlay {
+    background-image: radial-gradient(rgba(255,255,255,0.02) 1px, transparent 1px);
+    background-size: 24px 24px;
+}
+
+.portal-node-card {
+    position: relative;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    padding: 3.5rem 2.5rem;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    transition: transform var(--transition-smooth), border-color var(--transition-smooth), box-shadow var(--transition-smooth);
+}
+
+.portal-node-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(6, 182, 212, 0.25);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+}
+
+.node-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.65rem;
+    color: #050811;
+    margin-bottom: 2rem;
+    transition: transform 0.5s ease;
+}
+
+.portal-node-card:hover .node-icon {
+    transform: rotateY(180deg);
+}
+
+.bg-teal { background: linear-gradient(135deg, #14b8a6, #0d9488); }
+.bg-cyan { background: linear-gradient(135deg, #06b6d4, #0891b2); }
+.bg-blue { background: linear-gradient(135deg, #3b82f6, #2563eb); }
+
+.portal-node-card h3 { font-size: 1.4rem; margin-bottom: 1rem; color: #ffffff; }
+.portal-node-card p { color: var(--text-secondary); font-size: 0.95rem; line-height: 1.65; }
+
+/* Subtle scanning kinetic accent glow on active item lines */
+.node-glow-line {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(to right, transparent, var(--accent-primary), transparent);
+    transform: scaleX(0);
+    transition: transform 0.4s ease;
+}
+
+.portal-node-card:hover .node-glow-line {
+    transform: scaleX(1);
+}
+
+/* Security Compliance Presentation Center with Radar Rings */
+.security-section {
+    border-top: 1px solid var(--border-color);
+    background: radial-gradient(circle at 50% 100%, rgba(20, 184, 166, 0.04), transparent 65%);
+}
+
+.max-width-800 { max-width: 800px; margin: 0 auto; }
+
+.shield-container {
+    position: relative;
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.security-mega-icon {
+    font-size: 4.2rem;
+    position: relative;
+    z-index: 2;
+}
+
+.shield-radar-wave {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border: 2px solid var(--accent-primary);
+    border-radius: 50%;
+    opacity: 0;
+    animation: radarRipple 2.5s cubic-bezier(0.1, 0.8, 0.3, 1) infinite;
+    z-index: 1;
+}
+
+.security-section h2 { font-size: 2.6rem; margin-bottom: 1.5rem; letter-spacing: -0.5px; }
+
+.compliance-badges-grid {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 3.5rem;
+    flex-wrap: wrap;
+}
+
+.compliance-badges-grid span {
+    background-color: rgba(255, 255, 255, 0.02);
+    border: 1px solid var(--border-color);
+    padding: 0.85rem 1.75rem;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    transition: background-color var(--transition-smooth), border-color var(--transition-smooth);
+}
+
+.compliance-badges-grid span:hover {
+    background-color: rgba(20, 184, 166, 0.05);
+    border-color: rgba(20, 184, 166, 0.3);
+}
+
+.compliance-badges-grid i { color: var(--accent-primary); }
+
+/* ==========================================================================
+   ANIMATION KEYFRAME REGISTRY
+   ========================================================================== */
+@keyframes badgeFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-4px); }
+}
+
+@keyframes greenRadarPulse {
+    0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.6); }
+    70% { box-shadow: 0 0 0 10px rgba(16, 185, 129, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+}
+
+@keyframes radarRipple {
+    0% { transform: scale(0.6); opacity: 0.8; }
+    100% { transform: scale(1.6); opacity: 0; }
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN CORRECTIONS
+   ========================================================================== */
+@media (max-width: 1024px) {
+    .eco-hero-content h1 { font-size: 3rem; }
+    .eco-panel-img { height: 380px; }
+}
+
+@media (max-width: 768px) {
+    .eco-hero-video-container { height: auto; padding: 8rem 0 5rem; }
+    .hero-video-element { display: none; } /* Drop heavy background video download sizes on small standard cellular phones */
+    .eco-hero-video-container { background: linear-gradient(to bottom, #070a12, #0b0f19); }
+    .eco-hero-content h1 { font-size: 2.4rem; }
+    .eco-text-block h2 { font-size: 2rem; }
+    .compliance-badges-grid { flex-direction: column; gap: 1rem; align-items: center; }
+    .compliance-badges-grid span { width: 100%; max-width: 320px; justify-content: center; }
+}

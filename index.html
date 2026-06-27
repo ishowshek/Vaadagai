@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vaadagai | Premium Home Rental Management Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-house-chimney-user text-gradient"></i> Vaadagai
+            </a>
+            <nav class="nav-menu">
+                <a href="./index.html" class="nav-link active">Home</a>
+                <a href="./about.html" class="nav-link">Our Ecosystem</a>
+                <a href="./location.html" class="nav-link">TN Hubs</a>
+                <a href="./properties.html" class="nav-link">Marketplace</a>
+                <a href="./service.html" class="nav-link">Management Services</a>
+                <a href="./contact.html" class="nav-link">Support Desk</a>
+            </nav>
+            <div class="header-actions">
+                <button class="btn btn-secondary" onclick="openModal('registerModal')">List Property</button>
+                <button class="btn btn-primary" onclick="openModal('loginModal')"><i class="fa-solid fa-user-shield"></i> Portal Login</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="video-background-container">
+            <video autoplay loop muted playsinline class="bg-video-clip">
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-luxury-home-interior-with-modern-minimalist-design-41558-large.mp4" type="video/mp4">
+                Your browser does not support HTML5 video streaming loops.
+            </video>
+            <div class="hero-overlay-curtain"></div>
+        </div>
+        
+        <div class="hero-container">
+            <span class="badge">Tamil Nadu's Elite Rental Network</span>
+            <h1>Streamlining Property Management From <span class="text-gradient">Chennai to Coimbatore</span></h1>
+            <p class="hero-lead">An all-in-one automation portal for owners looking to maximize yield, and tenants searching for premium living across TN's primary residential hubs.</p>
+            
+            <div class="search-engine-box">
+                <div class="search-field">
+                    <label><i class="fa-solid fa-location-dot"></i> Zone</label>
+                    <select>
+                        <option value="chennai">Chennai Metro</option>
+                        <option value="coimbatore">Coimbatore Greater</option>
+                        <option value="madurai">Madurai Core</option>
+                        <option value="trichy">Trichy Urban</option>
+                    </select>
+                </div>
+                <div class="search-field">
+                    <label><i class="fa-solid fa-building-circle-check"></i> Layout</label>
+                    <select>
+                        <option value="all">All Configurations</option>
+                        <option value="apartment">Luxury Apartment</option>
+                        <option value="villa">Gated Community Villa</option>
+                        <option value="penthouse">Penthouse</option>
+                    </select>
+                </div>
+                <div class="search-field">
+                    <label><i class="fa-solid fa-money-bill-wave"></i> Budget</label>
+                    <select>
+                        <option value="1">₹25,000 - ₹50,000</option>
+                        <option value="2">₹50,000 - ₹1,00,000</option>
+                        <option value="3">₹1,00,000+</option>
+                    </select>
+                </div>
+                <button class="search-btn"><i class="fa-solid fa-magnifying-glass"></i> Find Rentals</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding stats-section">
+        <div class="container grid grid-4">
+            <div class="stat-card">
+                <h3>₹4.5B+</h3>
+                <p>Rental Assets Managed</p>
+            </div>
+            <div class="stat-card">
+                <h3>12,000+</h3>
+                <p>Verified Tenants Placed</p>
+            </div>
+            <div class="stat-card">
+                <h3>99.4%</h3>
+                <p>On-Time Digital Rent Collection</p>
+            </div>
+            <div class="stat-card">
+                <h3>4.8/5</h3>
+                <p>Owner Satisfaction Index</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding grey-bg">
+        <div class="container">
+            <div class="section-header">
+                <h2>Prime Hubs of Operation</h2>
+                <p>Deploying professional tenant placement and automated maintenance oversight in Tamil Nadu's fast-growing hotspots.</p>
+            </div>
+            <div class="grid grid-3">
+                <div class="location-card">
+                    <div class="img-wrapper">
+                        <img src="https://imgcdn.houssed.com/assets/Files/Projects/6992/Project%20Image/e86f8fd06c9f362b787e787c8c3a03b7.webp" alt="Chennai Core Rentals">
+                    </div>
+                    <div class="location-info">
+                        <h3>Chennai Metro</h3>
+                        <p>OMR, ECR, Anna Nagar, and Adyar high-rise management specialists.</p>
+                        <a href="locations/chennai.html" class="explore-link">View 1,240 Units <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </div>
+                <div class="location-card">
+                    <div class="img-wrapper">
+                        <img src="https://www.mayflowerenterprises.com/assets/img/about/vision-2.jpg" alt="Coimbatore Premium Properties">
+                    </div>
+                    <div class="location-info">
+                        <h3>Coimbatore Greater</h3>
+                        <p>Luxury gated community villas across Race Course, Saravanampatti, and RS Puram.</p>
+                        <a href="locations/coimbatore.html" class="explore-link">View 850 Units <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </div>
+                <div class="location-card">
+                    <div class="img-wrapper">
+                        <img src="https://www.buildofy.com/blog/content/images/2024/03/01.jpg" alt="Madurai Housing Framework">
+                    </div>
+                    <div class="location-info">
+                        <h3>Madurai & South Hubs</h3>
+                        <p>Traditional executive flats and premium independent complexes in Anna Nagar & KK Nagar.</p>
+                        <a href="locations/madurai.html" class="explore-link">View 410 Units <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Managed Properties</h2>
+                <p>Every single home listed below undergoes stringent safety, verification, and automated background evaluations.</p>
+            </div>
+            <div class="grid grid-3">
+                <div class="property-card">
+                    <div class="prop-badge status-managed">Fully Managed</div>
+                    <img src="https://www.krahejarealty.com/_next/image?url=%2Fimg%2Fblog%2Fblog69.webp&w=1920&q=75" alt="Skyline Onyx Penthouse">
+                    <div class="prop-content">
+                        <span class="price-tag">₹85,000 / mo</span>
+                        <h3>Skyline Onyx Multi-Storey</h3>
+                        <p class="location-text"><i class="fa-solid fa-location-dot"></i> Boat Club Road, Adyar, Chennai</p>
+                        <div class="prop-specs">
+                            <span><i class="fa-solid fa-bed"></i> 3 BHK</span>
+                            <span><i class="fa-solid fa-bath"></i> 3 Bath</span>
+                            <span><i class="fa-solid fa-vector-square"></i> 2,400 sqft</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="property-card">
+                    <div class="prop-badge status-managed">Fully Managed</div>
+                    <img src="https://www.mayflowerenterprises.com/assets/img/about/vision-2.jpg" alt="The Mayflower Meadows Villa">
+                    <div class="prop-content">
+                        <span class="price-tag">₹1,20,000 / mo</span>
+                        <h3>The Mayflower Meadows Villa</h3>
+                        <p class="location-text"><i class="fa-solid fa-location-dot"></i> Race Course Road, Coimbatore</p>
+                        <div class="prop-specs">
+                            <span><i class="fa-solid fa-bed"></i> 4 BHK</span>
+                            <span><i class="fa-solid fa-bath"></i> 4 Bath</span>
+                            <span><i class="fa-solid fa-vector-square"></i> 3,800 sqft</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="property-card">
+                    <div class="prop-badge status-available">Immediate Move-In</div>
+                    <img src="https://www.buildofy.com/blog/content/images/2024/03/01.jpg" alt="Traditional Brick Fusion Mansion">
+                    <div class="prop-content">
+                        <span class="price-tag">₹45,000 / mo</span>
+                        <h3>Traditional Brick Fusion Home</h3>
+                        <p class="location-text"><i class="fa-solid fa-location-dot"></i> Chokkikulam, Madurai</p>
+                        <div class="prop-specs">
+                            <span><i class="fa-solid fa-bed"></i> 2 BHK</span>
+                            <span><i class="fa-solid fa-bath"></i> 2 Bath</span>
+                            <span><i class="fa-solid fa-vector-square"></i> 1,650 sqft</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding dark-bg text-white">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="text-white">What Our Ecosystem Automates</h2>
+                <p class="text-muted">We remove the stress out of property rental ownership with robust software structures and physical validation.</p>
+            </div>
+            <div class="grid grid-3">
+                <div class="service-box">
+                    <div class="service-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+                    <h3>Automated Escrow Billing</h3>
+                    <p>Rent is collected digitally on the 1st of every month via instant e-mandates and split natively to your target banking accounts.</p>
+                </div>
+                <div class="service-box">
+                    <div class="service-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>Deep KYC Tenant Screening</h3>
+                    <p>Comprehensive identity confirmation checks linking criminal databases, institutional employment validation, and past credit rating structures.</p>
+                </div>
+                <div class="service-box">
+                    <div class="service-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                    <h3>On-Demand Maintenance</h3>
+                    <p>Tenants file structural tickets through their personal portal panels, directly assigning localized vetted contractors within minutes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding workflow-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Simple Onboarding Flow</h2>
+                <p>Getting your Tamil Nadu property under professional system management takes under an hour.</p>
+            </div>
+            <div class="grid grid-4 workflow-steps">
+                <div class="step-item">
+                    <div class="step-number">01</div>
+                    <h3>Submit Details</h3>
+                    <p>Provide location specifics, structural configuration parameters, and lease price expectations.</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">02</div>
+                    <h3>System Inspection</h3>
+                    <p>Our engineers run a multi-point physical confirmation routine on your unit plumbing, electrical wiring, and wall status.</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">03</div>
+                    <h3>Smart AI Match</h3>
+                    <p>The platform cross-references and matches corporate tenants looking for houses within that identical area tier index.</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">04</div>
+                    <h3>Hands-Free Yields</h3>
+                    <p>Lease documents are authenticated digitally via secure biometric protocols. Monthly income lands right inside your bank vault.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding grey-bg">
+        <div class="container">
+            <div class="section-header">
+                <h2>Trusted by Elite NRIs & Local Landlords</h2>
+                <p>Read honest experience logs from asset owners operating with our platform framework.</p>
+            </div>
+            <div class="grid grid-2">
+                <div class="testimonial-bubble">
+                    <p class="quote-text">"Managing four luxury blocks in Saravanampatti while residing in London was an absolute nightmare until I moved everything to Vaadagai. Rent processing runs on clockwork, and repairs happen instantly without a single personal phone call."</p>
+                    <div class="user-meta">
+                        <strong>Karthik Ramaswamy</strong>
+                        <span>NRI Landlord (Coimbatore Native)</span>
+                    </div>
+                </div>
+                <div class="testimonial-bubble">
+                    <p class="quote-text">"As a tech manager on OMR Road, finding verified listings without broker spam felt impossible. Vaadagai cleared the clutter. The tenant logging dashboard makes processing requests incredibly straightforward."</p>
+                    <div class="user-meta">
+                        <strong>Deepika Sundar</strong>
+                        <span>Software Engineer, Tenant at Adyar</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="cta-container">
+            <h2>Ready to Stabilize Your Property Operations?</h2>
+            <p>Join thousands of smart real estate investors across Chennai, Coimbatore, and Trichy who have automated their monthly asset yield cycles.</p>
+            <div class="cta-actions">
+                <button class="btn btn-white" onclick="openModal('registerModal')">List My Asset Now</button>
+                <button class="btn btn-outline-white" onclick="openModal('loginModal')">Explore Tenant Portal</button>
+            </div>
+        </div>
+    </section>
+
+    <div id="loginModal" class="modal-backdrop">
+        <div class="modal-box">
+            <span class="close-btn" onclick="closeModal('loginModal')">&times;</span>
+            <div class="modal-layout">
+                <div class="modal-brand-side">
+                    <h3>Secure System Authentication</h3>
+                    <p>Accessing tenant tracking registers, document records, and escrow ledger books.</p>
+                </div>
+                <div class="modal-form-side">
+                    <h2>Welcome Back</h2>
+                    <p class="subtitle">Select your system authorization tier node</p>
+                    <form action="dashboard/gateway.html" method="POST" class="auth-form">
+                        <div class="form-group">
+                            <label>Account Hierarchy</label>
+                            <select required name="user_role">
+                                <option value="owner">Asset Proprietor (Owner)</option>
+                                <option value="tenant">Lease Resident (Tenant)</option>
+                                <option value="vendor">Maintenance Vendor Contractor</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" placeholder="name@vaadagai.com" required name="email">
+                        </div>
+                        <div class="form-group">
+                            <label>Access Key / Password</label>
+                            <input type="password" placeholder="••••••••" required name="password">
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Authenticate Access</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="registerModal" class="modal-backdrop">
+        <div class="modal-box">
+            <span class="close-btn" onclick="closeModal('registerModal')">&times;</span>
+            <div class="modal-layout">
+                <div class="modal-brand-side registration-img">
+                    <h3>Onboard Your Asset Portfolio</h3>
+                    <p>Get instant market rate yield analytics assessments inside our modern engine tracking system.</p>
+                </div>
+                <div class="modal-form-side">
+                    <h2>Register Asset</h2>
+                    <p class="subtitle">Fill out primary location coordinates</p>
+                    <form action="dashboard/register-success.html" method="POST" class="auth-form">
+                        <div class="form-group">
+                            <label>Full Legal Name</label>
+                            <input type="text" placeholder="Arun Kumar" required name="fullName">
+                        </div>
+                        <div class="form-group">
+                            <label>Target City Location</label>
+                            <select required name="targetCity">
+                                <option value="chennai">Chennai</option>
+                                <option value="coimbatore">Coimbatore</option>
+                                <option value="madurai">Madurai</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Property Structural Form</label>
+                            <input type="text" placeholder="e.g. 3 BHK Luxury Gated Villa" required name="propType">
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Submit For Validation</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-top-grid container">
+            <div class="footer-column brand-col">
+                <a href="index.html" class="footer-logo"><i class="fa-solid fa-house-chimney-user"></i> Vaadagai</a>
+                <p class="footer-description">Vaadagai is an enterprise-grade digital real estate management utility suite built to secure properties, screen tenants, automate maintenance tickets, and settle payment assets across Tamil Nadu's developing real estate zones.</p>
+                <div class="social-links-row">
+                    <a href="https://facebook.com/vaadagai" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://twitter.com/vaadagai" target="_blank" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="https://linkedin.com/company/vaadagai" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://instagram.com/vaadagai" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>System Architecture</h4>
+                <ul class="footer-links">
+                    <li><a href="platform/search.html">Tenant Search Engine</a></li>
+                    <li><a href="platform/screening.html">KYC Background Screening</a></li>
+                    <li><a href="platform/escrow.html">Automated Escrow Pay</a></li>
+                    <li><a href="platform/maintenance.html">Maintenance Ticket Routing</a></li>
+                    <li><a href="developer/api.html">API Integration Nodes</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Quick Controls</h4>
+                <ul class="footer-links">
+                    <li><a href="analytics/global.html">Platform Analytics</a></li>
+                    <li><a href="hubs/tamilnadu.html">Operational Hotspots</a></li>
+                    <li><a href="marketplace/listings.html">Premium Listed Portfolios</a></li>
+                    <li><a href="case-studies/reviews.html">Owner Case Logs</a></li>
+                    <li><a href="portal/gateway.html">Portal Gateway</a></li>
+                </ul>
+            </div>
+            <div class="footer-column Contact-col">
+                <h4>HQ Operations Hub</h4>
+                <p class="address-text">
+                    <i class="fa-solid fa-building-user"></i> <strong>Vaadagai Tech Solutions Private Limited</strong><br>
+                    Level 5, TVH Agnitio Park, Old Mahabalipuram Road (OMR),<br>
+                    Perungudi, Chennai - 600096,<br>
+                    Tamil Nadu, India.
+                </p>
+                <p class="contact-meta">
+                    <span><i class="fa-solid fa-envelope"></i> corporate@vaadagai.com</span><br>
+                    <span><i class="fa-solid fa-phone-volume"></i> +91 (44) 4920-3000</span>
+                </p>
+            </div>
+        </div>
+        <div class="footer-bottom-bar">
+            <div class="container bottom-flex">
+                <p>&copy; 2026 Vaadagai Technologies. Engineered by Senior Systems Architects. All Rights Reserved.</p>
+                <div class="legal-anchors">
+                    <a href="legal/terms.html">Terms of System Operation</a>
+                    <a href="legal/privacy.html">Privacy Ledger Rules</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function openModal(modalId) {
+            document.getElementById(modalId).classList.add('active');
+            document.body.style.overflow = 'hidden'; 
+        }
+        function closeModal(modalId) {
+            document.getElementById(modalId).classList.remove('active');
+            document.body.style.overflow = 'auto'; 
+        }
+    </script>
+</body>
+</html>

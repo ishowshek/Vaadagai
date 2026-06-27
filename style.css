@@ -1,0 +1,364 @@
+/* ==========================================================================
+   GLOBAL ARCHITECTURE & SYSTEM VARIABLES
+   ========================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    --bg-main: #0b0f19;          /* Deep obsidian midnight slate */
+    --bg-surface: #131c2e;       /* Card surface dark blue */
+    --bg-surface-elev: #1e293b;  /* Elevated surface element slate */
+    --accent-primary: #14b8a6;   /* Rich deep cyan teal */
+    --accent-secondary: #06b6d4; /* Vibrant electric cyan */
+    --text-primary: #f8fafc;     /* Clean clear alpha white */
+    --text-secondary: #94a3b8;   /* Functional layout gray */
+    --border-color: rgba(148, 163, 184, 0.1);
+    --radius-lg: 16px;
+    --radius-md: 10px;
+    --radius-sm: 6px;
+    --transition-smooth: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+    --font-primary: 'Plus Jakarta Sans', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    font-family: var(--font-primary);
+    overflow-x: hidden;
+    line-height: 1.6;
+    padding-top: 80px;
+}
+
+h1, h2, h3, h4 {
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    line-height: 1.25;
+}
+
+.container {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.section-padding { padding: 7.5rem 0; }
+.grey-bg { background-color: rgba(30, 41, 59, 0.25); }
+.dark-bg { background-color: #070a12; }
+
+/* Grid Layout Arrays */
+.grid { display: grid; gap: 2.5rem; }
+.grid-2 { grid-template-columns: repeat(auto-fit, minmax(450px, 1fr)); }
+.grid-3 { grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); }
+.grid-4 { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+
+.section-header { text-align: center; max-width: 700px; margin: 0 auto 4.5rem; }
+.section-header h2 { font-size: 2.5rem; margin-bottom: 1rem; }
+.section-header p { color: var(--text-secondary); font-size: 1.1rem; }
+
+/* Buttons System */
+.btn {
+    font-family: var(--font-primary);
+    padding: 0.8rem 1.75rem;
+    border-radius: var(--radius-md);
+    font-weight: 700;
+    font-size: 0.95rem;
+    cursor: pointer;
+    border: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    transition: var(--transition-smooth);
+}
+
+.btn-primary { background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary)); color: #000000; }
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(20, 184, 166, 0.35); }
+.btn-secondary { background-color: rgba(255, 255, 255, 0.04); color: var(--text-primary); border: 1px solid var(--border-color); }
+.btn-secondary:hover { background-color: rgba(255, 255, 255, 0.08); }
+.btn-white { background-color: #ffffff; color: #000000; }
+.btn-outline-white { background-color: transparent; color: #ffffff; border: 1px solid rgba(255, 255, 255, 0.3); }
+.btn-outline-white:hover { background-color: rgba(255, 255, 255, 0.1); }
+.btn-full { width: 100%; justify-content: center; }
+
+/* Bulletproof Text Clip & Gradients */
+.text-gradient {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: var(--accent-primary);
+}
+
+.badge {
+    background-color: rgba(20, 184, 166, 0.12);
+    border: 1px solid rgba(20, 184, 166, 0.25);
+    color: var(--accent-primary);
+    padding: 0.4rem 1.1rem;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+    display: inline-block;
+}
+
+/* ==========================================================================
+   FIXED STICKY HEADER
+   ========================================================================== */
+.main-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    background-color: rgba(11, 15, 25, 0.85);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border-color);
+    z-index: 999;
+}
+
+.header-container {
+    max-width: 1400px;
+    height: 100%;
+    margin: 0 auto;
+    padding: 0 2.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo { font-size: 1.6rem; font-weight: 800; color: #ffffff; text-decoration: none; display: flex; align-items: center; gap: 0.6rem; }
+.nav-menu { display: flex; gap: 2.25rem; }
+.nav-link { color: var(--text-secondary); text-decoration: none; font-size: 0.95rem; font-weight: 500; transition: var(--transition-smooth); }
+.nav-link:hover, .nav-link.active { color: var(--accent-primary); }
+.header-actions { display: flex; align-items: center; gap: 1rem; }
+
+/* ==========================================================================
+   HERO SYSTEM WITH VIDEO CLIPS STREAMING LAYERS
+   ========================================================================== */
+.hero-section {
+    position: relative;
+    padding: 7.5rem 0 10rem;
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.video-background-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.bg-video-clip {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-overlay-curtain {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(11, 15, 25, 0.82), #0b0f19);
+}
+
+.hero-container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    text-align: center;
+    position: relative;
+    z-index: 5;
+}
+
+.hero-container h1 { font-size: 3.75rem; margin-bottom: 1.5rem; line-height: 1.15; }
+.hero-lead { font-size: 1.25rem; color: var(--text-secondary); margin-bottom: 3.5rem; }
+
+/* Integrated Search bar */
+.search-engine-box {
+    background-color: var(--bg-surface);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 1rem;
+    border-radius: 20px;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    text-align: left;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+}
+
+.search-field { flex: 1; display: flex; flex-direction: column; padding: 0.5rem 1rem; border-right: 1px solid var(--border-color); }
+.search-field:last-of-type { border-right: none; }
+.search-field label { font-size: 0.75rem; font-weight: 700; color: var(--accent-primary); text-transform: uppercase; margin-bottom: 0.4rem; display: flex; align-items: center; gap: 0.4rem; }
+.search-field select { background: transparent; border: none; color: #ffffff; font-family: var(--font-primary); font-size: 1rem; font-weight: 600; outline: none; cursor: pointer; width: 100%; }
+.search-field select option { background-color: var(--bg-surface); }
+.search-btn { background-color: var(--accent-primary); color: #000000; border: none; height: 60px; padding: 0 2rem; border-radius: var(--radius-lg); font-weight: 800; cursor: pointer; display: flex; align-items: center; gap: 0.6rem; transition: var(--transition-smooth); }
+.search-btn:hover { background-color: var(--accent-secondary); }
+
+/* ==========================================================================
+   METRICS, LOCATIONS, AND LISTINGS GRID PATTERNS
+   ========================================================================== */
+.stats-section { border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); padding: 3.5rem 0; text-align: center; }
+.stat-card h3 { font-size: 2.75rem; margin-bottom: 0.25rem; background: linear-gradient(135deg, #ffffff, var(--text-secondary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; color: #ffffff; }
+.stat-card p { color: var(--accent-primary); font-weight: 600; font-size: 0.9rem; text-transform: uppercase; }
+
+/* Locations Card Framework */
+.location-card { background-color: var(--bg-surface); border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border-color); transition: var(--transition-smooth); }
+.location-card:hover { transform: translateY(-6px); border-color: rgba(20, 184, 166, 0.3); }
+.location-card .img-wrapper { height: 250px; width: 100%; overflow: hidden; }
+.location-card .img-wrapper img { width: 100%; height: 100%; object-fit: cover; transition: var(--transition-smooth); }
+.location-card:hover .img-wrapper img { transform: scale(1.06); }
+.location-info { padding: 2rem; }
+.location-info h3 { font-size: 1.4rem; margin-bottom: 0.5rem; }
+.location-info p { color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 1.5rem; min-height: 45px; }
+.explore-link { color: var(--accent-primary); font-weight: 700; text-decoration: none; font-size: 0.95rem; display: inline-flex; align-items: center; gap: 0.5rem; }
+
+/* Real Estate Property Listings */
+.property-card { background-color: var(--bg-surface); border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border-color); position: relative; }
+.prop-badge { position: absolute; top: 1.25rem; left: 1.25rem; padding: 0.4rem 0.9rem; border-radius: var(--radius-sm); font-size: 0.75rem; font-weight: 700; z-index: 2; }
+.status-managed { background-color: #06b6d4; color: #000000; }
+.status-available { background-color: #10b981; color: #000000; }
+.property-card img { width: 100%; height: 240px; object-fit: cover; }
+.prop-content { padding: 2rem; }
+.price-tag { font-size: 1.4rem; font-weight: 800; color: var(--accent-primary); display: block; margin-bottom: 0.5rem; }
+.property-card h3 { font-size: 1.25rem; margin-bottom: 0.5rem; }
+.location-text { color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 1.5rem; }
+.prop-specs { border-top: 1px solid var(--border-color); padding-top: 1.25rem; display: flex; justify-content: space-between; color: var(--text-secondary); font-size: 0.85rem; font-weight: 600; }
+
+/* Services & Steps Onboarding Modules */
+.service-box { background-color: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.05); padding: 3.5rem 2.5rem; border-radius: var(--radius-lg); transition: var(--transition-smooth); }
+.service-box:hover { background-color: var(--bg-surface); border-color: rgba(20, 184, 166, 0.2); }
+.service-icon { font-size: 2.25rem; color: var(--accent-primary); margin-bottom: 1.5rem; }
+.service-box h3 { font-size: 1.35rem; margin-bottom: 0.75rem; }
+.service-box p { color: var(--text-secondary); font-size: 0.95rem; }
+
+.workflow-section { border-bottom: 1px solid var(--border-color); }
+.step-number { font-size: 4.5rem; font-weight: 900; line-height: 1; background: linear-gradient(to bottom, rgba(20, 184, 166, 0.25), transparent); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 0.5rem; color: var(--accent-primary); }
+.step-item h3 { font-size: 1.2rem; margin-bottom: 0.5rem; }
+.step-item p { color: var(--text-secondary); font-size: 0.9rem; }
+
+.testimonial-bubble { background-color: var(--bg-surface); border: 1px solid var(--border-color); padding: 3rem; border-radius: var(--radius-lg); height: 100%; display: flex; flex-direction: column; justify-content: space-between; }
+.quote-text { font-size: 1.1rem; font-style: italic; color: #e2e8f0; margin-bottom: 2rem; }
+.user-meta strong { display: block; color: #ffffff; }
+.user-meta span { font-size: 0.85rem; color: var(--accent-primary); font-weight: 600; }
+
+.cta-section { padding: 6.5rem 2rem; background: linear-gradient(135deg, #0d9488, #0891b2); color: #ffffff; text-align: center; }
+.cta-container { max-width: 800px; margin: 0 auto; }
+.cta-container h2 { font-size: 2.75rem; margin-bottom: 1rem; }
+.cta-container p { font-size: 1.15rem; margin-bottom: 2.5rem; opacity: 0.9; }
+.cta-actions { display: flex; justify-content: center; gap: 1.25rem; }
+
+/* ==========================================================================
+   COMPULSORY PORTAL LOGIN/REGISTRATION PANEL ARCHITECTURE (MODALS)
+   ========================================================================== */
+.modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(7, 10, 18, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    z-index: 10000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+}
+
+.modal-backdrop.active { opacity: 1; pointer-events: auto; }
+.modal-box { background-color: var(--bg-surface); border: 1px solid rgba(255,255,255,0.08); width: 100%; max-width: 850px; border-radius: 24px; overflow: hidden; position: relative; box-shadow: 0 30px 70px rgba(0,0,0,0.6); transform: scale(0.95); transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1); }
+.modal-backdrop.active .modal-box { transform: scale(1); }
+.close-btn { position: absolute; top: 1.5rem; right: 2rem; font-size: 2.25rem; color: var(--text-secondary); cursor: pointer; z-index: 10; }
+.close-btn:hover { color: #ffffff; }
+
+.modal-layout { display: flex; min-height: 520px; }
+.modal-brand-side {
+    flex: 1;
+    background: linear-gradient(135deg, rgba(20, 184, 166, 0.95), rgba(6, 182, 212, 0.95)),
+                url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=600&q=80') no-repeat center center/cover;
+    background-blend-mode: multiply;
+    padding: 4rem 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    color: #000000;
+}
+.registration-img {
+    background: linear-gradient(135deg, rgba(20, 184, 166, 0.95), rgba(6, 182, 212, 0.95)),
+                url('https://www.mayflowerenterprises.com/assets/img/about/vision-2.jpg') no-repeat center center/cover;
+    background-blend-mode: multiply;
+}
+.modal-brand-side h3 { font-size: 1.8rem; margin-bottom: 0.75rem; }
+.modal-brand-side p { font-weight: 600; opacity: 0.85; font-size: 0.95rem; }
+
+.modal-form-side { flex: 1.2; padding: 4rem 3.5rem; background-color: var(--bg-surface); }
+.modal-form-side h2 { font-size: 2rem; margin-bottom: 0.25rem; }
+.modal-form-side .subtitle { color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 2.5rem; }
+
+.auth-form .form-group { margin-bottom: 1.5rem; }
+.auth-form label { display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; color: var(--accent-primary); margin-bottom: 0.5rem; }
+.auth-form input, .auth-form select { width: 100%; background-color: var(--bg-main); border: 1px solid var(--border-color); padding: 1rem 1.25rem; border-radius: var(--radius-md); color: #ffffff; font-family: var(--font-primary); font-size: 0.95rem; outline: none; transition: var(--transition-smooth); }
+.auth-form input:focus, .auth-form select:focus { border-color: var(--accent-primary); box-shadow: 0 0 0 4px rgba(20, 184, 166, 0.15); }
+
+/* ==========================================================================
+   COMPULSORY PROFESSIONAL FOOTER LAYER
+   ========================================================================== */
+.main-footer { background-color: #060911; border-top: 1px solid var(--border-color); padding: 6.5rem 0 0; }
+.footer-top-grid { display: grid; grid-template-columns: 2fr repeat(2, 1.2fr) 2fr; gap: 4rem; padding-bottom: 5.5rem; }
+.footer-logo { font-size: 1.6rem; font-weight: 800; color: #ffffff; text-decoration: none; display: inline-flex; align-items: center; gap: 0.6rem; margin-bottom: 1.5rem; }
+.footer-logo i { color: var(--accent-primary); }
+.footer-description { color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6; margin-bottom: 2rem; }
+.social-links-row { display: flex; gap: 0.85rem; }
+.social-links-row a { width: 42px; height: 42px; background-color: var(--bg-surface); color: var(--text-primary); display: flex; align-items: center; justify-content: center; border-radius: var(--radius-md); text-decoration: none; border: 1px solid var(--border-color); transition: var(--transition-smooth); }
+.social-links-row a:hover { background-color: var(--accent-primary); color: #000000; transform: translateY(-3px); }
+
+.footer-column h4 { font-size: 1.1rem; margin-bottom: 1.75rem; text-transform: uppercase; color: #ffffff; }
+.footer-links { list-style: none; }
+.footer-links li { margin-bottom: 0.85rem; }
+.footer-links a { color: var(--text-secondary); text-decoration: none; font-size: 0.95rem; transition: var(--transition-smooth); }
+.footer-links a:hover { color: var(--accent-primary); padding-left: 4px; }
+
+.address-text { color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 1.5rem; }
+.address-text i { color: var(--accent-primary); margin-right: 0.4rem; }
+.contact-meta { font-size: 0.95rem; color: #ffffff; font-weight: 600; }
+.contact-meta i { color: var(--accent-secondary); margin-right: 0.4rem; }
+
+.footer-bottom-bar { border-top: 1px solid var(--border-color); padding: 2rem 0; font-size: 0.85rem; color: var(--text-muted); }
+.bottom-flex { display: flex; justify-content: space-between; align-items: center; }
+.legal-anchors { display: flex; gap: 1.5rem; }
+.legal-anchors a { color: var(--text-muted); text-decoration: none; }
+.legal-anchors a:hover { color: var(--text-secondary); }
+
+/* RESPONSIVE DESIGN VIEWPORT LAYOUTS */
+@media (max-width: 1024px) {
+    .footer-top-grid { grid-template-columns: 1fr 1fr; gap: 3rem; }
+    .hero-container h1 { font-size: 2.75rem; }
+}
+@media (max-width: 768px) {
+    body { padding-top: 70px; }
+    .main-header { height: 70px; }
+    .nav-menu { display: none; }
+    .search-engine-box { flex-direction: column; align-items: stretch; }
+    .search-field { border-right: none; border-bottom: 1px solid var(--border-color); padding: 0.75rem 0; }
+    .bottom-flex { flex-direction: column; gap: 1rem; text-align: center; }
+    .modal-layout { flex-direction: column; }
+    .modal-brand-side { display: none; }
+}

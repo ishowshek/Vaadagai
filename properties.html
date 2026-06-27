@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Rental Marketplace | Vaadagai</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="properties.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-house-chimney-user text-gradient"></i> Vaadagai
+            </a>
+            <nav class="nav-menu">
+                <a href="./index.html" class="nav-link">Home</a>
+                <a href="./about.html" class="nav-link">Our Ecosystem</a>
+                <a href="./location.html" class="nav-link">TN Hubs</a>
+                <a href="./properties.css" class="nav-link active">Marketplace</a>
+                <a href="./service.html" class="nav-link">Management Services</a>
+                <a href="./contact.html" class="nav-link">Support Desk</a>
+            </nav>
+            <div class="header-actions">
+                <button class="btn btn-secondary" onclick="openModal('registerModal')">List Property</button>
+                <button class="btn btn-primary" onclick="openModal('loginModal')"><i class="fa-solid fa-user-shield"></i> Portal Login</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="marketplace-hero">
+        <div class="container">
+            <span class="badge"><i class="fa-solid fa-store"></i> Verified Listings</span>
+            <h1>Verified Real Estate <span class="text-gradient">Marketplace</span></h1>
+            <p class="market-lead">Explore fully managed, background-checked residential assets featuring automated rent structures and instant smart ticketing lines.</p>
+        </div>
+    </section>
+
+    <section class="market-split-section dark-bg">
+        <div class="container market-layout-grid">
+            
+            <aside class="filter-sidebar">
+                <h3><i class="fa-solid fa-sliders text-gradient"></i> System Filters</h3>
+                <form class="filter-form" onsubmit="event.preventDefault();">
+                    <div class="filter-group">
+                        <label>Target Hub Node</label>
+                        <select id="filter-city">
+                            <option value="all">All Tamil Nadu</option>
+                            <option value="chennai">Chennai Metro</option>
+                            <option value="coimbatore">Coimbatore Node</option>
+                            <option value="madurai">Madurai Node</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label>Asset Layout Tier</label>
+                        <select id="filter-type">
+                            <option value="all">All Structural Forms</option>
+                            <option value="villa">Luxury Gated Villa</option>
+                            <option value="apartment">Premium Apartment</option>
+                            <option value="penthouse">Sky Penthouse</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label>Monthly Valuation Range</label>
+                        <div class="range-labels">
+                            <span>₹20,000</span>
+                            <span>₹1,500,000+</span>
+                        </div>
+                        <input type="range" min="20000" max="150000" step="5000" class="slider-element">
+                    </div>
+
+                    <div class="filter-group">
+                        <label>Verification Matrices</label>
+                        <label class="checkbox-container">
+                            <input type="checkbox" checked>
+                            <span class="checkmark"></span> Vaadagai Managed Core
+                        </label>
+                        <label class="checkbox-container">
+                            <input type="checkbox">
+                            <span class="checkmark"></span> Instantly Available Units
+                        </label>
+                    </div>
+
+                    <button class="btn btn-primary btn-full"><i class="fa-solid fa-magnifying-glass"></i> Refresh Ledger</button>
+                </form>
+            </aside>
+
+            <main class="listings-container">
+                <div class="results-meta-bar">
+                    <p>Showing <span class="text-gradient">3 Premium Assets</span> under structural protection rules</p>
+                    <select class="sort-select">
+                        <option>Sort: Default Index</option>
+                        <option>Yield: High to Low</option>
+                        <option>Price: Low to High</option>
+                    </select>
+                </div>
+
+                <div class="grid grid-properties">
+                    <div class="property-card">
+                        <div class="prop-img-frame">
+                            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="Ecr Villa Chennai" class="prop-img">
+                            <span class="status-tag verified"><i class="fa-solid fa-shield-check"></i> Verified Core</span>
+                        </div>
+                        <div class="prop-body">
+                            <div class="prop-location-row">
+                                <span class="location-label"><i class="fa-solid fa-location-dot"></i> ECR, Chennai</span>
+                                <span class="tier-tag">Villa</span>
+                            </div>
+                            <h3>The Azure Gated Coastline Villa</h3>
+                            <p class="prop-summary-text">Premium 4 BHK automated luxury estate overlooking seaside corridors. Features full solar smart backup matrix integration.</p>
+                            <div class="prop-amenities-row">
+                                <span><i class="fa-solid fa-bed"></i> 4 Bed</span>
+                                <span><i class="fa-solid fa-bath"></i> 4 Bath</span>
+                                <span><i class="fa-solid fa-maximize"></i> 4,200 Sq.Ft</span>
+                            </div>
+                            <div class="prop-footer-deal">
+                                <div class="price-block">
+                                    <span class="price-val">₹1,20,000</span>
+                                    <span class="price-period">/ month</span>
+                                </div>
+                                <button class="btn btn-secondary btn-sm" onclick="openModal('loginModal')">View Asset Ledger</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="property-card">
+                        <div class="prop-img-frame">
+                            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=80" alt="Apartment OMR Chennai" class="prop-img">
+                            <span class="status-tag verified"><i class="fa-solid fa-shield-check"></i> Verified Core</span>
+                        </div>
+                        <div class="prop-body">
+                            <div class="prop-location-row">
+                                <span class="location-label"><i class="fa-solid fa-location-dot"></i> OMR Tech Hub, Chennai</span>
+                                <span class="tier-tag">Apartment</span>
+                            </div>
+                            <h3>Meridian Heights Smart Complex</h3>
+                            <p class="prop-summary-text">Modern high-rise 3 BHK structure positioned inside primary IT park zones. High-speed network arrays standard setup.</p>
+                            <div class="prop-amenities-row">
+                                <span><i class="fa-solid fa-bed"></i> 3 Bed</span>
+                                <span><i class="fa-solid fa-bath"></i> 3 Bath</span>
+                                <span><i class="fa-solid fa-maximize"></i> 1,850 Sq.Ft</span>
+                            </div>
+                            <div class="prop-footer-deal">
+                                <div class="price-block">
+                                    <span class="price-val">₹45,000</span>
+                                    <span class="price-period">/ month</span>
+                                </div>
+                                <button class="btn btn-secondary btn-sm" onclick="openModal('loginModal')">View Asset Ledger</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="property-card">
+                        <div class="prop-img-frame">
+                            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" alt="Villa Racecourse Coimbatore" class="prop-img">
+                            <span class="status-tag verification-pending"><i class="fa-solid fa-clock"></i> Inspection Phase</span>
+                        </div>
+                        <div class="prop-body">
+                            <div class="prop-location-row">
+                                <span class="location-label"><i class="fa-solid fa-location-dot"></i> Race Course, Coimbatore</span>
+                                <span class="tier-tag">Villa</span>
+                            </div>
+                            <h3>Heritage Fields Custom Bungalow</h3>
+                            <p class="prop-summary-text">Stately residential estate situated inside low-density green zones. Fully automated irrigation and field systems deployment.</p>
+                            <div class="prop-amenities-row">
+                                <span><i class="fa-solid fa-bed"></i> 5 Bed</span>
+                                <span><i class="fa-solid fa-bath"></i> 6 Bath</span>
+                                <span><i class="fa-solid fa-maximize"></i> 5,600 Sq.Ft</span>
+                            </div>
+                            <div class="prop-footer-deal">
+                                <div class="price-block">
+                                    <span class="price-val">₹1,80,000</span>
+                                    <span class="price-period">/ month</span>
+                                </div>
+                                <button class="btn btn-secondary btn-sm" onclick="openModal('loginModal')">View Asset Ledger</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+        </div>
+    </section>
+
+    <div id="loginModal" class="modal-backdrop">
+        <div class="modal-box">
+            <span class="close-btn" onclick="closeModal('loginModal')">&times;</span>
+            <div class="modal-layout">
+                <div class="modal-brand-side">
+                    <h3>Secure System Authentication</h3>
+                    <p>Accessing tenant tracking registers, document records, and escrow ledger books.</p>
+                </div>
+                <div class="modal-form-side">
+                    <h2>Welcome Back</h2>
+                    <p class="subtitle">Select your system authorization tier node</p>
+                    <form class="auth-form" onsubmit="event.preventDefault();">
+                        <div class="form-group">
+                            <label>Account Hierarchy</label>
+                            <select required>
+                                <option value="owner">Asset Proprietor (Owner)</option>
+                                <option value="tenant">Lease Resident (Tenant)</option>
+                                <option value="vendor">Maintenance Vendor Contractor</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" placeholder="name@vaadagai.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Access Key / Password</label>
+                            <input type="password" placeholder="••••••••" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Authenticate Access</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="registerModal" class="modal-backdrop">
+        <div class="modal-box">
+            <span class="close-btn" onclick="closeModal('registerModal')">&times;</span>
+            <div class="modal-layout">
+                <div class="modal-brand-side registration-img">
+                    <h3>Onboard Your Asset Portfolio</h3>
+                    <p>Get instant market rate yield analytics assessments inside our modern engine tracking system.</p>
+                </div>
+                <div class="modal-form-side">
+                    <h2>Register Asset</h2>
+                    <p class="subtitle">Fill out primary location coordinates</p>
+                    <form class="auth-form" onsubmit="event.preventDefault();">
+                        <div class="form-group">
+                            <label>Full Legal Name</label>
+                            <input type="text" placeholder="Arun Kumar" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Target City Location</label>
+                            <select required>
+                                <option value="chennai">Chennai</option>
+                                <option value="coimbatore">Coimbatore</option>
+                                <option value="madurai">Madurai</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Property Structural Form</label>
+                            <input type="text" placeholder="e.g. 3 BHK Luxury Gated Villa" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Submit For Validation</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-top-grid container">
+            <div class="footer-column brand-col">
+                <a href="index.html" class="footer-logo"><i class="fa-solid fa-house-chimney-user"></i> Vaadagai</a>
+                <p class="footer-description">Vaadagai is an enterprise-grade digital real estate management utility suite built to secure properties, screen tenants, automate maintenance tickets, and settle payment assets across Tamil Nadu's developing real estate zones.</p>
+                <div class="social-links-row">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>System Architecture</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Tenant Search Engine</a></li>
+                    <li><a href="#">KYC Background Screening</a></li>
+                    <li><a href="#">Automated Escrow Pay</a></li>
+                    <li><a href="#">Maintenance Ticket Routing</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Quick Controls</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Platform Analytics</a></li>
+                    <li><a href="locations.html">Operational Hotspots</a></li>
+                    <li><a href="properties.html">Premium Listed Portfolios</a></li>
+                    <li><a href="portal/gateway.html">Portal Gateway</a></li>
+                </ul>
+            </div>
+            <div class="footer-column Contact-col">
+                <h4>HQ Operations Hub</h4>
+                <p class="address-text">
+                    <i class="fa-solid fa-building-user"></i> <strong>Vaadagai Tech Solutions Private Limited</strong><br>
+                    Level 5, TVH Agnitio Park, OMR,<br>
+                    Perungudi, Chennai - 600096,<br>
+                    Tamil Nadu, India.
+                </p>
+            </div>
+        </div>
+        <div class="footer-bottom-bar">
+            <div class="container bottom-flex">
+                <p>&copy; 2026 Vaadagai Technologies. All Rights Reserved.</p>
+                <div class="legal-anchors">
+                    <a href="#">Terms of System Operation</a>
+                    <a href="#">Privacy Ledger Rules</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function openModal(modalId) {
+            document.getElementById(modalId).classList.add('active');
+            document.body.style.overflow = 'hidden'; 
+        }
+        function closeModal(modalId) {
+            document.getElementById(modalId).classList.remove('active');
+            document.body.style.overflow = 'auto'; 
+        }
+    </script>
+</body>
+</html>

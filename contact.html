@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support Desk & Communications | Vaadagai</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact.css">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- SECTION 1: GLOBAL HEADER -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-house-chimney-user text-gradient"></i> Vaadagai
+            </a>
+            <nav class="nav-menu">
+                <a href="./index.html" class="nav-link">Home</a>
+                <a href="./about.html" class="nav-link">Our Ecosystem</a>
+                <a href="./location.html" class="nav-link">TN Hubs</a>
+                <a href="./properties.html" class="nav-link">Marketplace</a>
+                <a href="./service.html" class="nav-link">Management Services</a>
+                <a href="./contact.html" class="nav-link active">Support Desk</a>
+            </nav>
+            <div class="header-actions">
+                <button class="btn btn-secondary" onclick="openModal('registerModal')">List Property</button>
+                <button class="btn btn-primary" onclick="openModal('loginModal')"><i class="fa-solid fa-user-shield"></i> Portal Login</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECTION 2: COMMUNICATIONS HERO BANNER -->
+    <section class="contact-hero">
+        <div class="container text-center">
+            <span class="badge"><i class="fa-solid fa-headset"></i> Open Channels</span>
+            <h1>Connect With Our <span class="text-gradient">Operations Team</span></h1>
+            <p class="contact-lead">Initialize system asset routing inquiries, query lease validation metrics, or establish fast emergency vendor maintenance dispatches.</p>
+        </div>
+    </section>
+
+    <!-- SECTION 3: COMMUNICATIONS GRID INTERFACE -->
+    <section class="contact-split-section dark-bg">
+        <div class="container contact-grid-layout">
+            
+            <!-- LEFT PANEL: DIRECT COMMUNICATIONS LEDGER -->
+            <div class="contact-info-panel">
+                <div class="info-group-card">
+                    <span class="badge badge-pulse"><i class="fa-solid fa-bolt"></i> Real-time SLA</span>
+                    <h2>Direct Routing Paths</h2>
+                    <p class="panel-subtext">Bypass primary triage buffers by reaching dedicated infrastructure nodes directly.</p>
+                </div>
+
+                <div class="comms-directory">
+                    <!-- NODE 1 -->
+                    <div class="directory-node">
+                        <div class="node-icon-frame"><i class="fa-solid fa-building-circle-check"></i></div>
+                        <div>
+                            <h4>Asset Onboarding Desk</h4>
+                            <p>portfolio.management@vaadagai.com</p>
+                            <span><i class="fa-solid fa-clock"></i> Response window: &lt; 4 Hours</span>
+                        </div>
+                    </div>
+
+                    <!-- NODE 2 -->
+                    <div class="directory-node">
+                        <div class="node-icon-frame"><i class="fa-solid fa-receipt"></i></div>
+                        <div>
+                            <h4>Escrow & Clearing Registry</h4>
+                            <p>ledger.clearing@vaadagai.com</p>
+                            <span><i class="fa-solid fa-clock"></i> Response window: &lt; 2 Hours</span>
+                        </div>
+                    </div>
+
+                    <!-- NODE 3 -->
+                    <div class="directory-node">
+                        <div class="node-icon-frame"><i class="fa-solid fa-truck-ramp-box"></i></div>
+                        <div>
+                            <h4>Emergency Urgent Logistics</h4>
+                            <p>+91 (44) 4901-8830</p>
+                            <span><i class="fa-solid fa-circle-dot text-gradient"></i> Hotlines Active 24/7/365</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT PANEL: DISPATCH MESSAGE CONSOLE FORM -->
+            <div class="contact-form-panel">
+                <h3><i class="fa-solid fa-envelope-open-text text-gradient"></i> Dispatch Log Packet</h3>
+                <p class="form-subtext">Fill standard coordinate files below to route requirements automatically.</p>
+
+                <form class="dispatch-form" onsubmit="event.preventDefault();">
+                    <div class="form-row grid-2">
+                        <div class="form-group">
+                            <label>Legal Full Name</label>
+                            <input type="text" placeholder="e.g. Ramesh Subramanian" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Secure Communication Mail</label>
+                            <input type="email" placeholder="ramesh@domain.com" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row grid-2">
+                        <div class="form-group">
+                            <label>Mobile Contact Vector</label>
+                            <input type="tel" placeholder="+91 98400 12345" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Inquiry Classification Node</label>
+                            <select required>
+                                <option value="onboard">New Asset Onboarding Matrix</option>
+                                <option value="escrow">Escrow Balance Adjustments</option>
+                                <option value="tenant">Tenant Background Vetting Issue</option>
+                                <option value="maintenance">Urgent Vendor Engineering Callout</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Message Content Payload</label>
+                        <textarea placeholder="Outline explicit asset properties details or log ticket strings..." rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full"><i class="fa-solid fa-paper-plane"></i> Inject Form Packet</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION 4: MAP CORRIDOR INTERACTIVE MAP VIEW -->
+    <section class="map-iframe-section gray-bg">
+        <div class="container-fluid no-padding">
+            <!-- Employs standard Google Maps iframe pin configured for OMR Tech Parks, Perungudi, Chennai -->
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.0033621430045!2d80.24584287593952!3d12.971661114878433!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a525d482a4d33b5%3A0x6fb0d2498263302d!2sTVH%20Agnitio%20Park!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin" 
+                class="hq-embedded-map" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </section>
+
+    <!-- COMPULSORY AUTHENTICATION MODALS -->
+    <div id="loginModal" class="modal-backdrop">
+        <div class="modal-box">
+            <span class="close-btn" onclick="closeModal('loginModal')">&times;</span>
+            <div class="modal-layout">
+                <div class="modal-brand-side">
+                    <h3>Secure System Authentication</h3>
+                    <p>Accessing tenant tracking registers, document records, and escrow ledger books.</p>
+                </div>
+                <div class="modal-form-side">
+                    <h2>Welcome Back</h2>
+                    <p class="subtitle">Select your system authorization tier node</p>
+                    <form class="auth-form" onsubmit="event.preventDefault();">
+                        <div class="form-group">
+                            <label>Account Hierarchy</label>
+                            <select required>
+                                <option value="owner">Asset Proprietor (Owner)</option>
+                                <option value="tenant">Lease Resident (Tenant)</option>
+                                <option value="vendor">Maintenance Vendor Contractor</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" placeholder="name@vaadagai.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Access Key / Password</label>
+                            <input type="password" placeholder="••••••••" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Authenticate Access</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="registerModal" class="modal-backdrop">
+        <div class="modal-box">
+            <span class="close-btn" onclick="closeModal('registerModal')">&times;</span>
+            <div class="modal-layout">
+                <div class="modal-brand-side registration-img">
+                    <h3>Onboard Your Asset Portfolio</h3>
+                    <p>Get instant market rate yield analytics assessments inside our modern engine tracking system.</p>
+                </div>
+                <div class="modal-form-side">
+                    <h2>Register Asset</h2>
+                    <p class="subtitle">Fill out primary location coordinates</p>
+                    <form class="auth-form" onsubmit="event.preventDefault();">
+                        <div class="form-group">
+                            <label>Full Legal Name</label>
+                            <input type="text" placeholder="Arun Kumar" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Target City Location</label>
+                            <select required>
+                                <option value="chennai">Chennai</option>
+                                <option value="coimbatore">Coimbatore</option>
+                                <option value="madurai">Madurai</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Property Structural Form</label>
+                            <input type="text" placeholder="e.g. 3 BHK Luxury Gated Villa" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Submit For Validation</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION 5: SYSTEM FOOTER -->
+    <footer class="main-footer">
+        <div class="footer-top-grid container">
+            <div class="footer-column brand-col">
+                <a href="index.html" class="footer-logo"><i class="fa-solid fa-house-chimney-user"></i> Vaadagai</a>
+                <p class="footer-description">Vaadagai is an enterprise-grade digital real estate management utility suite built to secure properties, screen tenants, automate maintenance tickets, and settle payment assets across Tamil Nadu.</p>
+                <div class="social-links-row">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>System Architecture</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Tenant Search Engine</a></li>
+                    <li><a href="#">KYC Background Screening</a></li>
+                    <li><a href="#">Automated Escrow Pay</a></li>
+                    <li><a href="#">Maintenance Ticket Routing</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Quick Controls</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Platform Analytics</a></li>
+                    <li><a href="locations.html">Operational Hotspots</a></li>
+                    <li><a href="properties.html">Premium Listed Portfolios</a></li>
+                    <li><a href="portal/gateway.html">Portal Gateway</a></li>
+                </ul>
+            </div>
+            <div class="footer-column Contact-col">
+                <h4>HQ Operations Hub</h4>
+                <p class="address-text">
+                    <i class="fa-solid fa-building-user"></i> <strong>Vaadagai Tech Solutions Private Limited</strong><br>
+                    Level 5, TVH Agnitio Park, OMR,<br>
+                    Perungudi, Chennai - 600096,<br>
+                    Tamil Nadu, India.
+                </p>
+            </div>
+        </div>
+        <div class="footer-bottom-bar">
+            <div class="container bottom-flex">
+                <p>&copy; 2026 Vaadagai Technologies. All Rights Reserved.</p>
+                <div class="legal-anchors">
+                    <a href="#">Terms of System Operation</a>
+                    <a href="#">Privacy Ledger Rules</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTION CONTROLLER -->
+    <script>
+        function openModal(modalId) {
+            document.getElementById(modalId).classList.add('active');
+            document.body.style.overflow = 'hidden'; 
+        }
+        function closeModal(modalId) {
+            document.getElementById(modalId).classList.remove('active');
+            document.body.style.overflow = 'auto'; 
+        }
+    </script>
+</body>
+</html>

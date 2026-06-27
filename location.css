@@ -1,0 +1,288 @@
+/* ==========================================================================
+   REGIONAL OPERATIONS HUBS LAYOUT SHEET (WITH VIDEO HERO INTEGRATION)
+   ========================================================================== */
+
+/* Cinematic Video Hero System Container */
+.hubs-video-hero {
+    position: relative;
+    width: 100%;
+    height: 75vh;
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background-color: #050811;
+}
+
+/* Perfect cover fitting for background loops */
+.hero-bg-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* High contrast dark scrim to secure crisp text visibility */
+.video-hero-scrim {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, 
+                rgba(7, 10, 18, 0.85) 0%, 
+                rgba(7, 10, 18, 0.6) 50%, 
+                #070a12 100%);
+    z-index: 2;
+}
+
+/* Foreground content over template layers */
+.hubs-hero-content {
+    position: relative;
+    z-index: 3;
+    text-align: center;
+    padding: 0 1.5rem;
+}
+
+.hubs-hero-content h1 {
+    font-size: 3.5rem;
+    max-width: 850px;
+    margin: 1.5rem auto;
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.hubs-lead {
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.hero-action-row {
+    margin-top: 2.5rem;
+}
+
+.badge-pulse {
+    background: rgba(6, 182, 212, 0.15) !important;
+    border: 1px solid rgba(6, 182, 212, 0.4) !important;
+    color: var(--accent-secondary) !important;
+    animation: simplePulse 2s infinite;
+}
+
+/* Card Module Architecture */
+.hub-card {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    transition: var(--transition-smooth);
+}
+
+.hub-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(20, 184, 166, 0.3);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4);
+}
+
+.hub-image-container {
+    position: relative;
+    height: 220px;
+    overflow: hidden;
+}
+
+.hub-card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-smooth);
+}
+
+.hub-card:hover .hub-card-img {
+    transform: scale(1.05);
+}
+
+.hub-tag {
+    position: absolute;
+    top: 1.25rem;
+    right: 1.25rem;
+    background: rgba(7, 10, 18, 0.75);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: var(--accent-primary);
+    padding: 0.4rem 1rem;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.hub-body {
+    padding: 2rem;
+}
+
+.hub-body h3 {
+    font-size: 1.5rem;
+    color: #ffffff;
+    margin-bottom: 0.75rem;
+}
+
+.hub-desc {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    height: 70px;
+}
+
+/* Data stats split inside cards */
+.hub-stats {
+    display: flex;
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+    padding: 1rem 0;
+    margin-bottom: 1.5rem;
+}
+
+.stat-node {
+    flex: 1;
+    text-align: center;
+}
+
+.stat-node:first-child {
+    border-right: 1px solid var(--border-color);
+}
+
+.stat-node strong {
+    display: block;
+    font-size: 1.25rem;
+    color: #ffffff;
+}
+
+.stat-node span {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+}
+
+.hub-features-list {
+    list-style: none;
+    padding: 0;
+}
+
+.hub-features-list li {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.hub-features-list i {
+    color: var(--accent-secondary);
+}
+
+/* Operations Metrics Layout Components */
+.alignment-center {
+    align-items: center;
+}
+
+.grid-pattern-bg {
+    background-image: radial-gradient(rgba(255,255,255,0.02) 1px, transparent 1px);
+    background-size: 24px 24px;
+}
+
+.metric-progress-block {
+    margin-top: 1.75rem;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.95rem;
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+}
+
+.progress-info strong {
+    color: var(--accent-primary);
+}
+
+.progress-bar-container {
+    width: 100%;
+    height: 6px;
+    background-color: var(--border-color);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(to right, var(--accent-primary), var(--accent-secondary));
+    border-radius: 10px;
+}
+
+.progress-fill.alert-fill {
+    background: linear-gradient(to right, #ef4444, #f43f5e);
+}
+
+/* Graphic Regional Coordinate Matrix Mockup */
+.map-vector-placeholder {
+    height: 380px;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    position: relative;
+    overflow: hidden;
+}
+
+.pulse-node {
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+}
+
+.pulse-label {
+    position: absolute;
+    left: 22px;
+    top: -5px;
+    white-space: nowrap;
+    color: #ffffff;
+    font-size: 0.8rem;
+    font-weight: 700;
+    background: rgba(7, 10, 18, 0.8);
+    padding: 0.2rem 0.6rem;
+    border-radius: 4px;
+    border: 1px solid var(--border-color);
+}
+
+.chennai-node { top: 25%; right: 25%; background-color: var(--accent-primary); box-shadow: 0 0 12px var(--accent-primary); }
+.coimbatore-node { top: 55%; left: 30%; background-color: var(--accent-secondary); box-shadow: 0 0 12px var(--accent-secondary); }
+.madurai-node { bottom: 25%; left: 50%; background-color: #3b82f6; box-shadow: 0 0 12px #3b82f6; }
+
+/* Simple Keyframe Registries */
+@keyframes simplePulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.8; }
+}
+
+/* Media Responsiveness Updates */
+@media (max-width: 1024px) {
+    .hubs-hero-content h1 { font-size: 2.8rem; }
+}
+
+@media (max-width: 768px) {
+    .hero-bg-video { display: none; } 
+    .hubs-video-hero { height: auto; padding: 8rem 0 4rem; background: linear-gradient(to bottom, #070a12, #0b0f19); }
+    .map-vector-placeholder { height: 280px; margin-top: 3rem; }
+}

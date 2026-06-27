@@ -1,0 +1,259 @@
+/* ==========================================================================
+   ENTERPRISE SERVICES PLATFORM PRESENTATION MATRIX
+   ========================================================================== */
+
+/* Hero Heading Alignment Layout */
+.services-hero {
+    padding: 9rem 0 4.5rem;
+    background: radial-gradient(circle at 10% 10%, rgba(6, 182, 212, 0.05), transparent 50%),
+                linear-gradient(to bottom, #070a12, #090d16);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.services-hero h1 {
+    font-size: 3.2rem;
+    margin: 1rem 0 1.2rem;
+}
+
+.services-lead {
+    font-size: 1.15rem;
+    color: var(--text-secondary);
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* Linear Procedural Pipeline Construction */
+.pipeline-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 3rem;
+    margin-top: 3.5rem;
+    position: relative;
+}
+
+/* Dynamic interconnecting framework piping path lines */
+.pipeline-row::before {
+    content: "";
+    position: absolute;
+    top: 30px;
+    left: 10%;
+    right: 10%;
+    height: 2px;
+    background: linear-gradient(to right, var(--border-color) 0%, var(--accent-primary) 50%, var(--border-color) 100%);
+    z-index: 1;
+}
+
+.pipeline-step {
+    flex: 1;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+.step-number-frame {
+    width: 60px;
+    height: 60px;
+    background-color: #0c111d;
+    border: 2px solid var(--border-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    position: relative;
+}
+
+.step-num {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+/* Dynamic glow indicators on step nodes */
+.pipeline-step:first-child .step-number-frame {
+    border-color: var(--accent-primary);
+    box-shadow: 0 0 15px rgba(20, 184, 166, 0.3);
+}
+
+.pipeline-step:first-child .step-num {
+    color: var(--accent-primary);
+}
+
+.step-pulse-ring {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border: 1px solid var(--accent-primary);
+    border-radius: 50%;
+    animation: ringRipple 2s ease-out infinite;
+}
+
+.pipeline-step h3 {
+    font-size: 1.25rem;
+    color: #ffffff;
+    margin-bottom: 0.75rem;
+}
+
+.pipeline-step p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    max-width: 280px;
+    margin: 0 auto;
+}
+
+/* Structural Visual Pricing Tier System */
+.grid-pattern-bg {
+    background-image: radial-gradient(rgba(255,255,255,0.02) 1px, transparent 1px);
+    background-size: 24px 24px;
+}
+
+.pricing-grid-layout {
+    margin-top: 4rem;
+    align-items: stretch;
+}
+
+.price-card {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 3rem 2.25rem;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    transition: var(--transition-smooth);
+}
+
+.price-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+.card-tier-title {
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    letter-spacing: 1px;
+    margin-bottom: 1.5rem;
+}
+
+.price-value-row {
+    display: flex;
+    align-items: baseline;
+    gap: 2px;
+    margin-bottom: 1.25rem;
+    color: #ffffff;
+}
+
+.price-value-row .currency {
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.price-value-row .amt {
+    font-size: 3.2rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.price-value-row .term {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-left: 4px;
+}
+
+.tier-summary {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+    margin-bottom: 2rem;
+    height: 50px;
+}
+
+/* Customized Perk Checklist Matrices */
+.tier-perks {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.tier-perks li {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.tier-perks i {
+    color: var(--accent-primary);
+    font-size: 0.95rem;
+}
+
+.tier-perks li.disabled {
+    color: var(--text-muted);
+    text-decoration: line-through;
+}
+
+.tier-perks li.disabled i {
+    color: var(--text-muted);
+}
+
+/* Premium Highlighted Tier Variations Styles */
+.featured-tier {
+    border-color: var(--accent-primary);
+    box-shadow: 0 20px 40px rgba(20, 184, 166, 0.08);
+    background: radial-gradient(circle at 50% 0%, rgba(20, 184, 166, 0.03), transparent 70%),
+                var(--bg-surface);
+}
+
+.featured-tier .card-tier-title {
+    color: var(--accent-primary);
+}
+
+.featured-tier .tier-perks i {
+    color: var(--accent-secondary);
+}
+
+.featured-ribbon {
+    position: absolute;
+    top: 1.25rem;
+    right: 1.25rem;
+    background-color: rgba(20, 184, 166, 0.12);
+    border: 1px solid rgba(20, 184, 166, 0.3);
+    color: var(--accent-primary);
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 0.3rem 0.75rem;
+    border-radius: 4px;
+    letter-spacing: 0.5px;
+}
+
+/* Ensure actions stick cleanly to the base row of unequal panels */
+.price-card .btn {
+    margin-top: auto;
+}
+
+/* Animations Keyframes */
+@keyframes ringRipple {
+    0% { transform: scale(0.95); opacity: 0.8; }
+    100% { transform: scale(1.4); opacity: 0; }
+}
+
+/* Media Adaptation Breakdowns */
+@media (max-width: 1024px) {
+    .pipeline-row { flex-direction: column; gap: 2.5rem; }
+    .pipeline-row::before { display: none; }
+    .pipeline-step p { max-width: 100%; }
+}
+
+@media (max-width: 480px) {
+    .services-hero h1 { font-size: 2.4rem; }
+    .price-card { padding: 2.5rem 1.75rem; }
+}

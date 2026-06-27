@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Management Services | Vaadagai</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="services.css">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- SECTION 1: GLOBAL HEADER -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-house-chimney-user text-gradient"></i> Vaadagai
+            </a>
+            <nav class="nav-menu">
+                <a href="./index.html" class="nav-link">Home</a>
+                <a href="./about.html" class="nav-link">Our Ecosystem</a>
+                <a href="./location.html" class="nav-link">TN Hubs</a>
+                <a href="./properties.html" class="nav-link">Marketplace</a>
+                <a href="./service.html" class="nav-link active">Management Services</a>
+                <a href="./contact.html" class="nav-link">Support Desk</a>
+            </nav>
+            <div class="header-actions">
+                <button class="btn btn-secondary" onclick="openModal('registerModal')">List Property</button>
+                <button class="btn btn-primary" onclick="openModal('loginModal')"><i class="fa-solid fa-user-shield"></i> Portal Login</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECTION 2: SERVICES SYSTEM HERO -->
+    <section class="services-hero">
+        <div class="container text-center">
+            <span class="badge"><i class="fa-solid fa-gears"></i> Operational Suites</span>
+            <h1>Enterprise Property <span class="text-gradient">Management</span></h1>
+            <p class="services-lead">Automate marketing vectors, complete legally compliant tenant vetting matrices, and secure yields without micro-managing active site fixes.</p>
+        </div>
+    </section>
+
+    <!-- SECTION 3: WORKFLOW STEP PIPELINE -->
+    <section class="section-padding dark-bg text-white">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>The Lifecycle Pipeline</h2>
+                <p class="text-muted">How Vaadagai standardizes asset deployment from onboarding to profit clearing.</p>
+            </div>
+
+            <div class="pipeline-row">
+                <!-- STEP 1 -->
+                <div class="pipeline-step">
+                    <div class="step-number-frame">
+                        <span class="step-num">01</span>
+                        <div class="step-pulse-ring"></div>
+                    </div>
+                    <h3>Asset Auditing</h3>
+                    <p>Field engineering representatives inspect layout configurations, catalog appliances, and verify structural status markers.</p>
+                </div>
+                <!-- STEP 2 -->
+                <div class="pipeline-step">
+                    <div class="step-number-frame">
+                        <span class="step-num">02</span>
+                    </div>
+                    <h3>Vetting & Match</h3>
+                    <p>Corporate histories and legal backgrounds are verified through decentralized government ledger API points.</p>
+                </div>
+                <!-- STEP 3 -->
+                <div class="pipeline-step">
+                    <div class="step-number-frame">
+                        <span class="step-num">03</span>
+                    </div>
+                    <h3>Escrow Routing</h3>
+                    <p>Rents process directly through instant automated routing pathways straight to the proprietor bank ledger coordinates.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: PRICING TIERS MATRIX -->
+    <section class="section-padding light-bg grid-pattern-bg">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Transparent Tier Architectures</h2>
+                <p>Select an operational scale tier structured around your asset structural demands.</p>
+            </div>
+
+            <div class="grid grid-3 pricing-grid-layout">
+                
+                <!-- TIER 1 -->
+                <div class="price-card">
+                    <div class="card-tier-title">Basic Escrow Node</div>
+                    <div class="price-value-row">
+                        <span class="currency">₹</span>
+                        <span class="amt">1,999</span>
+                        <span class="term">/mo /unit</span>
+                    </div>
+                    <p class="tier-summary">Perfect for local single-unit owners needing clear payment routing protection layouts.</p>
+                    <ul class="tier-perks">
+                        <li><i class="fa-solid fa-check"></i> Automated UPI Payment Rails</li>
+                        <li><i class="fa-solid fa-check"></i> Basic Digital Rent Slip Registry</li>
+                        <li><i class="fa-solid fa-check"></i> Standard E-Lease Templates</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark"></i> Direct Emergency Plumbing Dispatch</li>
+                    </ul>
+                    <button class="btn btn-secondary btn-full" onclick="openModal('registerModal')">Deploy Node</button>
+                </div>
+
+                <!-- TIER 2: FEATURED SYSTEM TIER -->
+                <div class="price-card featured-tier">
+                    <div class="featured-ribbon">Most Deployed</div>
+                    <div class="card-tier-title">Managed Core Suite</div>
+                    <div class="price-value-row">
+                        <span class="currency">₹</span>
+                        <span class="amt">4,499</span>
+                        <span class="term">/mo /unit</span>
+                    </div>
+                    <p class="tier-summary">Full hands-free oversight tier for premium property landlords and foreign NRI profiles.</p>
+                    <ul class="tier-perks">
+                        <li><i class="fa-solid fa-check"></i> Biometric KYC Background Screening</li>
+                        <li><i class="fa-solid fa-check"></i> 90-Min Emergency Repair Dispatch</li>
+                        <li><i class="fa-solid fa-check"></i> Automated Escrow Clearing Lines</li>
+                        <li><i class="fa-solid fa-check"></i> Visual Inspection Proof Logs</li>
+                    </ul>
+                    <button class="btn btn-primary btn-full" onclick="openModal('registerModal')">Deploy Suite</button>
+                </div>
+
+                <!-- TIER 3 -->
+                <div class="price-card">
+                    <div class="card-tier-title">Portfolio Enterprise</div>
+                    <div class="price-value-row">
+                        <span class="currency">Custom</span>
+                    </div>
+                    <p class="tier-summary">Custom setups for high-density builders, developers, and gated multi-villa complexes.</p>
+                    <ul class="tier-perks">
+                        <li><i class="fa-solid fa-check"></i> Dedicated On-Site Account Engineers</li>
+                        <li><i class="fa-solid fa-check"></i> Priority API System Sandboxes</li>
+                        <li><i class="fa-solid fa-check"></i> Unified Custom White-Label Portals</li>
+                        <li><i class="fa-solid fa-check"></i> Global Bulk Legal Compliance</li>
+                    </ul>
+                    <button class="btn btn-secondary btn-full" onclick="openModal('registerModal')">Contact Architecture</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPULSORY AUTHENTICATION MODALS -->
+    <div id="loginModal" class="modal-backdrop">
+        <div class="modal-box">
+            <span class="close-btn" onclick="closeModal('loginModal')">&times;</span>
+            <div class="modal-layout">
+                <div class="modal-brand-side">
+                    <h3>Secure System Authentication</h3>
+                    <p>Accessing tenant tracking registers, document records, and escrow ledger books.</p>
+                </div>
+                <div class="modal-form-side">
+                    <h2>Welcome Back</h2>
+                    <p class="subtitle">Select your system authorization tier node</p>
+                    <form class="auth-form" onsubmit="event.preventDefault();">
+                        <div class="form-group">
+                            <label>Account Hierarchy</label>
+                            <select required>
+                                <option value="owner">Asset Proprietor (Owner)</option>
+                                <option value="tenant">Lease Resident (Tenant)</option>
+                                <option value="vendor">Maintenance Vendor Contractor</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" placeholder="name@vaadagai.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Access Key / Password</label>
+                            <input type="password" placeholder="••••••••" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Authenticate Access</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="registerModal" class="modal-backdrop">
+        <div class="modal-box">
+            <span class="close-btn" onclick="closeModal('registerModal')">&times;</span>
+            <div class="modal-layout">
+                <div class="modal-brand-side registration-img">
+                    <h3>Onboard Your Asset Portfolio</h3>
+                    <p>Get instant market rate yield analytics assessments inside our modern engine tracking system.</p>
+                </div>
+                <div class="modal-form-side">
+                    <h2>Register Asset</h2>
+                    <p class="subtitle">Fill out primary location coordinates</p>
+                    <form class="auth-form" onsubmit="event.preventDefault();">
+                        <div class="form-group">
+                            <label>Full Legal Name</label>
+                            <input type="text" placeholder="Arun Kumar" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Target City Location</label>
+                            <select required>
+                                <option value="chennai">Chennai</option>
+                                <option value="coimbatore">Coimbatore</option>
+                                <option value="madurai">Madurai</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Property Structural Form</label>
+                            <input type="text" placeholder="e.g. 3 BHK Luxury Gated Villa" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Submit For Validation</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION 5: SYSTEM FOOTER -->
+    <footer class="main-footer">
+        <div class="footer-top-grid container">
+            <div class="footer-column brand-col">
+                <a href="index.html" class="footer-logo"><i class="fa-solid fa-house-chimney-user"></i> Vaadagai</a>
+                <p class="footer-description">Vaadagai is an enterprise-grade digital real estate management utility suite built to secure properties, screen tenants, automate maintenance tickets, and settle payment assets across Tamil Nadu.</p>
+                <div class="social-links-row">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>System Architecture</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Tenant Search Engine</a></li>
+                    <li><a href="#">KYC Background Screening</a></li>
+                    <li><a href="#">Automated Escrow Pay</a></li>
+                    <li><a href="#">Maintenance Ticket Routing</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Quick Controls</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Platform Analytics</a></li>
+                    <li><a href="locations.html">Operational Hotspots</a></li>
+                    <li><a href="properties.html">Premium Listed Portfolios</a></li>
+                    <li><a href="portal/gateway.html">Portal Gateway</a></li>
+                </ul>
+            </div>
+            <div class="footer-column Contact-col">
+                <h4>HQ Operations Hub</h4>
+                <p class="address-text">
+                    <i class="fa-solid fa-building-user"></i> <strong>Vaadagai Tech Solutions Private Limited</strong><br>
+                    Level 5, TVH Agnitio Park, OMR,<br>
+                    Perungudi, Chennai - 600096,<br>
+                    Tamil Nadu, India.
+                </p>
+            </div>
+        </div>
+        <div class="footer-bottom-bar">
+            <div class="container bottom-flex">
+                <p>&copy; 2026 Vaadagai Technologies. All Rights Reserved.</p>
+                <div class="legal-anchors">
+                    <a href="#">Terms of System Operation</a>
+                    <a href="#">Privacy Ledger Rules</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTION CONTROLLER -->
+    <script>
+        function openModal(modalId) {
+            document.getElementById(modalId).classList.add('active');
+            document.body.style.overflow = 'hidden'; 
+        }
+        function closeModal(modalId) {
+            document.getElementById(modalId).classList.remove('active');
+            document.body.style.overflow = 'auto'; 
+        }
+    </script>
+</body>
+</html>
